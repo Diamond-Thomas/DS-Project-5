@@ -1,5 +1,5 @@
 public class Main {
-    static void main() {
+    public static void main(String[] args) {
         ArrayCollection<Artifact> Artifacts = new ArrayCollection<>(10);
 
         Artifact Item1 = new Artifact("A101", "Stone Axe", "Neolithic");
@@ -21,6 +21,25 @@ public class Main {
         System.out.println("Was A101 removed? " + wasRemoved);
         System.out.println("New collection size: " + Artifacts.size());
         System.out.println("Still contains A101? " + Artifacts.contains(new Artifact("A101", "", "")));
+
+
+
+        //Linked List Part
+
+        LinkedCollection<Artifact> moreArtifacts = new LinkedCollection<>();
+
+        moreArtifacts.add(new Artifact("Bio101", "Biology Book", "Modern"));
+        moreArtifacts.add(new Artifact("Tech101", "Tech Book", "Modern"));
+        moreArtifacts.add(new Artifact("Math101", "Math Book", "Modern"));
+
+        Artifact searchKey = new Artifact("Tech101", "", "");
+
+        System.out.println(moreArtifacts.contains(searchKey));
+        System.out.println(moreArtifacts.get(searchKey));
+
+        moreArtifacts.remove(searchKey);
+
+        System.out.println(moreArtifacts.size());
 
 
     }

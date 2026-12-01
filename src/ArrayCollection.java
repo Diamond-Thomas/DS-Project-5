@@ -29,10 +29,10 @@ public class ArrayCollection<T> implements CollectionInterface<T> {
     public int find(T target) {
         for (int i = 0; i < numElements; i++) {
             if (elements[i].equals(target)) {
-                return i; // Found it! Return index
+                return i;
             }
         }
-        return -1; // Not found
+        return -1;
     }
 
     @Override
