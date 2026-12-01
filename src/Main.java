@@ -1,3 +1,6 @@
+import java.util.ArrayList;
+import java.util.Collections;
+
 public class Main {
     public static void main(String[] args) {
         ArrayCollection<Artifact> Artifacts = new ArrayCollection<>(10);
@@ -40,6 +43,36 @@ public class Main {
         moreArtifacts.remove(searchKey);
 
         System.out.println(moreArtifacts.size());
+
+
+
+
+        //THIS IS PART OF PHASE THREE!!!
+
+
+        System.out.println("\n\n\n=== SORTING PHASE!!! ===");
+
+        ArrayList<Artifact> modernArtifacts = new ArrayList<>();
+
+        modernArtifacts.add(new Artifact("M04", "Mask", "Modern"));
+        modernArtifacts.add(new Artifact("A01", "Arrow", "Modern"));
+        modernArtifacts.add(new Artifact("Z99", "Zebra Hide", "Modern"));
+        modernArtifacts.add(new Artifact("B12", "Balloon", "Modern"));
+
+        System.out.println("\nBefore Sorting:");
+
+        for (Artifact artifact : modernArtifacts) {
+            System.out.println(artifact);
+        }
+
+        Collections.sort(modernArtifacts);
+
+        System.out.println("\nAfter Sorting:");
+
+        for (Artifact artifact : modernArtifacts) {
+            System.out.println(artifact);
+        }
+
 
 
     }
